@@ -181,26 +181,96 @@
     ALIGN SELF
 ======================================== */
 
-.self-auto {
-    align-self: auto;
+
+/* Account for the actual row gap in fixed columns. */
+.row>.col-1 {
+    width: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 1 / 12 - var(--axis-row-gap-x, var(--gutter-x)));
 }
 
-.self-start {
-    align-self: flex-start;
+.row>.col-2 {
+    width: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 2 / 12 - var(--axis-row-gap-x, var(--gutter-x)));
 }
 
-.self-center {
-    align-self: center;
+.row>.col-3 {
+    width: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 3 / 12 - var(--axis-row-gap-x, var(--gutter-x)));
 }
 
-.self-end {
-    align-self: flex-end;
+.row>.col-4 {
+    width: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 4 / 12 - var(--axis-row-gap-x, var(--gutter-x)));
 }
 
-.self-stretch {
-    align-self: stretch;
+.row>.col-5 {
+    width: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 5 / 12 - var(--axis-row-gap-x, var(--gutter-x)));
 }
 
-.self-baseline {
-    align-self: baseline;
+.row>.col-6 {
+    width: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 6 / 12 - var(--axis-row-gap-x, var(--gutter-x)));
+}
+
+.row>.col-7 {
+    width: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 7 / 12 - var(--axis-row-gap-x, var(--gutter-x)));
+}
+
+.row>.col-8 {
+    width: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 8 / 12 - var(--axis-row-gap-x, var(--gutter-x)));
+}
+
+.row>.col-9 {
+    width: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 9 / 12 - var(--axis-row-gap-x, var(--gutter-x)));
+}
+
+.row>.col-10 {
+    width: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 10 / 12 - var(--axis-row-gap-x, var(--gutter-x)));
+}
+
+.row>.col-11 {
+    width: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 11 / 12 - var(--axis-row-gap-x, var(--gutter-x)));
+}
+
+.row>.col-12 {
+    width: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 12 / 12 - var(--axis-row-gap-x, var(--gutter-x)));
+}
+
+.row>.offset-1 {
+    margin-left: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 1 / 12);
+}
+
+.row>.offset-2 {
+    margin-left: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 2 / 12);
+}
+
+.row>.offset-3 {
+    margin-left: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 3 / 12);
+}
+
+.row>.offset-4 {
+    margin-left: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 4 / 12);
+}
+
+.row>.offset-5 {
+    margin-left: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 5 / 12);
+}
+
+.row>.offset-6 {
+    margin-left: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 6 / 12);
+}
+
+.row>.offset-7 {
+    margin-left: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 7 / 12);
+}
+
+.row>.offset-8 {
+    margin-left: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 8 / 12);
+}
+
+.row>.offset-9 {
+    margin-left: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 9 / 12);
+}
+
+.row>.offset-10 {
+    margin-left: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 10 / 12);
+}
+
+.row>.offset-11 {
+    margin-left: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 11 / 12);
 }

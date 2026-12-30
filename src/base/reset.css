@@ -94,18 +94,15 @@ textarea {
 
 /* Improve focus styles */
 
-:focus {
-  outline: none;
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
 }
 
 /* Accessibility */
 
 [hidden] {
   display: none !important;
-}
-
-html{
-    scroll-behavior: smooth;
 }
 
 /* =========================

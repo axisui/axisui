@@ -38,3 +38,20 @@ You are free to use, modify, and distribute this software in personal or commerc
 
 **AxisUI Team:**  
 Open-source CSS framework focused on modern web development.
+
+## Development
+
+Use Node.js 22 and run `npm ci`, `npm test`, and `npm run build`.
+The static CSS entry point is `src/main.css`. Build output is written to `dist/`.
+The framework does not require a runtime or a consumer-side build engine.
+
+## Foundation review (unreleased)
+
+Existing class names and token values are retained. Border radius uses the legacy
+`border-*` names; border width, style and color use explicit prefixes. The row
+column calculation now accounts for framework gutter and gap utilities. Custom
+CSS gap overrides must also update `--axis-row-gap-x` when using fixed columns.
+Keyboard focus is visible; form controls retain native borders. The reset still
+removes default list and link styling; a less intrusive optional reset is planned.
+Responsive variants, state variants, browser integration tests, and an on-demand
+engine are not implemented in this revision. Design kits will remain optional.

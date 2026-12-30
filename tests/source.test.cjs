@@ -1,0 +1,12 @@
+const { test } = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const root = path.resolve(__dirname, '../src');
+const entry = fs.readFileSync(path.join(root, 'main.css'), 'utf8');
+const imports = [...entry.matchAll(/@import "\.\/(.*?)";/g)].map(x => x[1]);
+const css = imports.map(x => fs.readFileSync(path.join(root, x), 'utf8')).join('\n');
+test('all CSS modules are imported once', () => { const files = fs.readdirSync(root, { recursive: true }).filter(x => x.endsWith('.css') && x !== 'main.css').sort(); assert.deepEqual([...imports].sort(), files) });
+test('all referenced tokens are defined', () => { const defs = new Set([...css.matchAll(/(--[\w-]+)\s*:/g)].map(x => x[1])); for (const x of css.matchAll(/var\((--[\w-]+)/g)) assert.ok(defs.has(x[1]), x[1]) });
+test('no repeated standalone class selectors', () => { const seen = new Set(); for (const x of css.matchAll(/^\.(\S+)\s*\{/gm)) { assert.ok(!seen.has(x[1]), x[1]); seen.add(x[1]) } });
+test('keyboard focus remains visible', () => { assert.match(css, /:focus-visible\s*\{[^}]*outline:/); assert.doesNotMatch(css, /:focus\s*\{[^}]*outline:\s*none/) });

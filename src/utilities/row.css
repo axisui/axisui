@@ -13,7 +13,7 @@ ROW SYSTEM
     width: 100%;
     --gutter-x: 1rem;
     --gutter-y: 0;
-    gap: var(--gutter-y) var(--gutter-x);
+    gap: var(--axis-row-gap-y, var(--gutter-y)) var(--axis-row-gap-x, var(--gutter-x));
 }
 
 /* ========================================
