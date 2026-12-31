@@ -1,88 +1,106 @@
-/* =========================================================
-    CONTAINER SYSTEM
-========================================================= */
-
-/* Base Container */
-
-.container {
+/* Container system: Bootstrap-style progressive widths, independent of utility ranges. */
+.container,
+.container-fluid,
+.container-full,
+.container-wide,
+.container-xs,
+.container-sm,
+.container-md,
+.container-lg,
+.container-xl,
+.container-2xl,
+.container-xxl {
+    box-sizing: border-box;
+    --axis-container-gutter: 1.5rem;
     width: 100%;
-    margin-left: auto;
-    margin-right: auto;
-    /* padding-left: var(--space-4);
-    padding-right: var(--space-4); */
+    max-width: none;
+    padding-inline: calc(var(--axis-container-gutter) * 0.5);
+    margin-inline: auto;
 }
 
-/* Fluid Container (Full width, still padded) */
-
-.container-fluid {
-    width: 100%;
-    margin-left: auto;
-    margin-right: auto;
-    /* padding-left: var(--space-4);
-    padding-right: var(--space-4); */
+.container-full {
+    padding-inline: 0;
 }
 
-/* Container Sizes */
+@media (min-width: 576px) {
 
-.container-xs {
-    max-width: 480px;
-}
-
-.container-sm {
-    max-width: 640px;
-}
-
-.container-md {
-    max-width: 768px;
-}
-
-.container-lg {
-    max-width: 1024px;
-}
-
-.container-xl {
-    max-width: 1280px;
-}
-
-.container-2xl {
-    max-width: 1536px;
-}
-
-/* Responsive Container (Auto scaling like Bootstrap) */
-
-@media (min-width: 480px) {
-    .container {
-        max-width: 480px;
+    .container,
+    .container-xs,
+    .container-sm {
+        max-width: 540px;
     }
-}
 
-@media (min-width: 640px) {
-    .container {
-        max-width: 640px;
+    .container-wide {
+        max-width: 560px;
     }
 }
 
 @media (min-width: 768px) {
-    .container {
-        max-width: 768px;
+
+    .container,
+    .container-xs,
+    .container-sm,
+    .container-md {
+        max-width: 720px;
+    }
+
+    .container-wide {
+        max-width: 752px;
     }
 }
 
-@media (min-width: 1024px) {
-    .container {
-        max-width: 1024px;
+@media (min-width: 992px) {
+
+    .container,
+    .container-xs,
+    .container-sm,
+    .container-md,
+    .container-lg {
+        max-width: 960px;
+    }
+
+    .container-wide {
+        max-width: 976px;
     }
 }
 
-@media (min-width: 1280px) {
-    .container {
-        max-width: 1280px;
+@media (min-width: 1200px) {
+
+    .container,
+    .container-xs,
+    .container-sm,
+    .container-md,
+    .container-lg,
+    .container-xl {
+        max-width: 1140px;
+    }
+
+    .container-wide {
+        max-width: 1180px;
     }
 }
 
-@media (min-width: 1536px) {
-    .container {
-        max-width: 1536px;
+@media (min-width: 1400px) {
+
+    .container,
+    .container-xs,
+    .container-sm,
+    .container-md,
+    .container-lg,
+    .container-xl,
+    .container-2xl,
+    .container-xxl {
+        max-width: 1320px;
+    }
+
+    .container-wide {
+        max-width: 1380px;
+    }
+}
+
+@media (min-width: 1600px) {
+    .container-wide {
+        max-width: 1560px;
     }
 }
 
