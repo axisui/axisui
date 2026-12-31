@@ -7,6 +7,7 @@
 @import "./utilities/display.css";
 @import "./utilities/flex.css";
 @import "./utilities/grid.css";
+@import "./utilities/alignment.css";
 @import "./utilities/position.css";
 @import "./utilities/width-height.css";
 @import "./utilities/borders.css";

@@ -126,7 +126,19 @@
     overflow: visible;
 }
 
+.overflow-clip {
+    overflow: clip;
+}
+
 /* Axis-specific overflow */
+
+.overflow-x-clip {
+    overflow-x: clip;
+}
+
+.overflow-y-clip {
+    overflow-y: clip;
+}
 
 .overflow-x-hidden {
     overflow-x: hidden;

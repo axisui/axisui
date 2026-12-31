@@ -40,18 +40,12 @@ ROW SYSTEM
     flex-direction: column-reverse;
 }
 
-
-/* ========================================
-   GUTTER SYSTEM
-======================================== */
-
 /* Remove gutter */
 
 .g-0 {
     --gutter-x: 0;
     --gutter-y: 0;
 }
-
 
 /* Small */
 
@@ -95,7 +89,6 @@ ROW SYSTEM
     --gutter-y: 2.5rem;
 }
 
-
 /* ========================================
    HORIZONTAL GUTTER
 ======================================== */
@@ -136,7 +129,6 @@ ROW SYSTEM
     --gutter-x: 2.5rem;
 }
 
-
 /* ========================================
    VERTICAL GUTTER
 ======================================== */
@@ -176,90 +168,6 @@ ROW SYSTEM
 .gy-8 {
     --gutter-y: 2.5rem;
 }
-
-
-/* ========================================
-   JUSTIFY CONTENT
-======================================== */
-
-.justify-start {
-    justify-content: flex-start;
-}
-
-.justify-center {
-    justify-content: center;
-}
-
-.justify-end {
-    justify-content: flex-end;
-}
-
-.justify-between {
-    justify-content: space-between;
-}
-
-.justify-around {
-    justify-content: space-around;
-}
-
-.justify-evenly {
-    justify-content: space-evenly;
-}
-
-
-/* ========================================
-   ALIGN ITEMS
-======================================== */
-
-.items-start {
-    align-items: flex-start;
-}
-
-.items-center {
-    align-items: center;
-}
-
-.items-end {
-    align-items: flex-end;
-}
-
-.items-stretch {
-    align-items: stretch;
-}
-
-.items-baseline {
-    align-items: baseline;
-}
-
-
-/* ========================================
-   ALIGN CONTENT
-======================================== */
-
-.content-start {
-    align-content: flex-start;
-}
-
-.content-center {
-    align-content: center;
-}
-
-.content-end {
-    align-content: flex-end;
-}
-
-.content-between {
-    align-content: space-between;
-}
-
-.content-around {
-    align-content: space-around;
-}
-
-.content-stretch {
-    align-content: stretch;
-}
-
 
 /* ========================================
    FULL CENTER SHORTCUT

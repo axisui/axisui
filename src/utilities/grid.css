@@ -1,6 +1,3 @@
-/* =========================================================
-    GRID UTILITIES
-========================================================= */
 /* Grid Container */
 
 .grid {
@@ -232,57 +229,3 @@
 .row-span-6 {
     grid-row: span 6 / span 6;
 }
-
-/* Justify Items */
-
-.justify-items-start {
-    justify-items: start;
-}
-
-.justify-items-center {
-    justify-items: center;
-}
-
-.justify-items-end {
-    justify-items: end;
-}
-
-.justify-items-stretch {
-    justify-items: stretch;
-}
-
-/* Align Items */
-
-.items-start {
-    align-items: start;
-}
-
-.items-center {
-    align-items: center;
-}
-
-.items-end {
-    align-items: end;
-}
-
-.items-stretch {
-    align-items: stretch;
-}
-
-/* Place Items (shortcut utilities) */
-
-.place-center {
-    place-items: center;
-}
-
-.place-start {
-    place-items: start;
-}
-
-.place-end {
-    place-items: end;
-}
-
-/* =====================================================
-    END — GRID SYSTEM
-===================================================== */
