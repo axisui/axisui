@@ -36,3 +36,12 @@ test('responsive alignment, overflow and spacing are retained', () => {
     }
 });
 test('all source utility rules have responsive counterparts', () => { for (const media of variants.nodes.filter(n => n.type === 'atrule')) { let count = 0; media.walkRules(() => count++); let expected = 0; for (const f of imports.filter(f => f.startsWith('utilities/') || f === 'responsive/container.css')) postcss.parse(fs.readFileSync(path.join(root, f), 'utf8')).walkRules(() => expected++); assert.equal(count, expected) } });
+
+test('new utility families are available at every breakpoint', () => {
+    for (const media of variants.nodes.filter(n => n.type === 'atrule')) {
+        const { key } = ranges.find(r => r.query === media.params);
+        for (const name of ['bg-cover', 'shadow-md', 'cursor-pointer', 'select-none', 'duration-300', 'transition-colors']) {
+            assert.ok(hasRule(media, [`.${key}\\:${name}`]), `${key}:${name}`);
+        }
+    }
+});

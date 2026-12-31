@@ -3,12 +3,13 @@
     "version": "0.1.0-alpha.3",
     "description": "A modular utility-first CSS framework for design freedom.",
     "scripts": {
-        "build": "npm run generate:responsive && postcss src/main.css -o dist/axisui.css && postcss dist/axisui.css -u cssnano -o dist/axisui.min.css",
+        "build": "npm run generate:responsive && postcss src/main.css --no-map -o dist/axisui.css && postcss dist/axisui.css -u cssnano --no-map -o dist/axisui.min.css",
         "watch": "postcss src/main.css -o dist/axisui.css -w",
         "prepack": "npm run build",
         "test": "npm run check:responsive && node --test tests/*.test.cjs",
         "generate:responsive": "node scripts/generate-responsive.cjs",
-        "check:responsive": "node scripts/generate-responsive.cjs --check"
+        "check:responsive": "node scripts/generate-responsive.cjs --check",
+        "test:build": "node scripts/check-build.cjs"
     },
     "keywords": [
         "frontend",

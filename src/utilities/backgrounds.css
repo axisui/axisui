@@ -1,0 +1,65 @@
+/* Backgrounds utilities */
+
+.bg-cover {
+    background-size: cover;
+}
+
+.bg-contain {
+    background-size: contain;
+}
+
+.bg-auto {
+    background-size: auto;
+}
+
+.bg-center {
+    background-position: center;
+}
+
+.bg-top {
+    background-position: top;
+}
+
+.bg-bottom {
+    background-position: bottom;
+}
+
+.bg-left {
+    background-position: left;
+}
+
+.bg-right {
+    background-position: right;
+}
+
+.bg-repeat {
+    background-repeat: repeat;
+}
+
+.bg-no-repeat {
+    background-repeat: no-repeat;
+}
+
+.bg-repeat-x {
+    background-repeat: repeat-x;
+}
+
+.bg-repeat-y {
+    background-repeat: repeat-y;
+}
+
+.bg-fixed {
+    background-attachment: fixed;
+}
+
+.bg-scroll {
+    background-attachment: scroll;
+}
+
+.bg-local {
+    background-attachment: local;
+}
+
+.bg-none {
+    background-image: none;
+}
