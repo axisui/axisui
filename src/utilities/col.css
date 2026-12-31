@@ -132,6 +132,10 @@
     OFFSET SYSTEM
 ======================================== */
 
+.offset-0 {
+    margin-left: 0;
+}
+
 .offset-1 {
     margin-left: 8.333333%;
 }
@@ -229,6 +233,10 @@
 
 .row>.col-12 {
     width: calc((100% + var(--axis-row-gap-x, var(--gutter-x))) * 12 / 12 - var(--axis-row-gap-x, var(--gutter-x)));
+}
+
+.row>.offset-0 {
+    margin-left: 0;
 }
 
 .row>.offset-1 {

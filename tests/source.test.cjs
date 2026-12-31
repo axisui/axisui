@@ -6,15 +6,33 @@ const root = path.resolve(__dirname, '../src');
 const entry = fs.readFileSync(path.join(root, 'main.css'), 'utf8');
 const imports = [...entry.matchAll(/@import "\.\/(.*?)";/g)].map(x => x[1]);
 const css = imports.map(x => fs.readFileSync(path.join(root, x), 'utf8')).join('\n');
-test('all CSS modules are imported once', () => { const files = fs.readdirSync(root, { recursive: true }).filter(x => x.endsWith('.css') && x !== 'main.css').sort(); assert.deepEqual([...imports].sort(), files) });
+test('all CSS modules are imported once', () => { const files = fs.readdirSync(root, { recursive: true }).map(x => x.replace(/\\/g, '/')).filter(x => x.endsWith('.css') && x !== 'main.css').sort(); assert.deepEqual([...imports].sort(), files) });
 test('all referenced tokens are defined', () => { const defs = new Set([...css.matchAll(/(--[\w-]+)\s*:/g)].map(x => x[1])); for (const x of css.matchAll(/var\((--[\w-]+)/g)) assert.ok(defs.has(x[1]), x[1]) });
 test('no repeated standalone class selectors', () => { const seen = new Set(); for (const x of css.matchAll(/^\.(\S+)\s*\{/gm)) { assert.ok(!seen.has(x[1]), x[1]); seen.add(x[1]) } });
 test('keyboard focus remains visible', () => { assert.match(css, /:focus-visible\s*\{[^}]*outline:/); assert.doesNotMatch(css, /:focus\s*\{[^}]*outline:\s*none/) });
 const postcss = require('postcss');
 const variants = postcss.parse(fs.readFileSync(path.join(root, 'responsive/variants.css'), 'utf8'));
-const bp = require('../scripts/breakpoints.json');
 const ranges = require('../scripts/ranges.cjs');
 test('responsive range boundaries and order', () => { assert.deepEqual(variants.nodes.filter(n => n.type === 'atrule').map(n => n.params), ranges.map(r => r.query)); assert.equal(ranges.find(r => r.key === 'md').query, '(480px < width <= 768px)'); assert.equal(ranges.find(r => r.key === 'xs').query, '(width <= 480px)') });
-test('all columns and aliases exist at every breakpoint', () => { for (const [i, media] of variants.nodes.filter(n => n.type === 'atrule').entries()) { const key = Object.keys(bp)[i]; for (let n = 1; n <= 12; n++) { assert.ok(media.nodes.some(r => r.selector === `.${key}\\:col-${n}, .col-${key}-${n}`)); assert.ok(media.nodes.some(r => r.selector === `:where(.row) > .${key}\\:col-${n}, :where(.row) > .col-${key}-${n}`)); } } });
-test('responsive alignment, overflow and spacing are retained', () => { for (const media of variants.nodes.filter(n => n.type === 'atrule')) { const key = ranges.find(r => r.query === media.params).key; for (const name of ['items-center', 'overflow-hidden', 'overflow-x-clip', 'px-4', 'gap-4', 'col-auto', 'offset-0']) assert.ok(media.nodes.some(r => r.selector?.split(', ').includes(`.${key}\\:${name}`)), `${key}:${name}`) } });
+const selectors = rule => rule.type === 'rule' ? rule.selectors.map(s => s.trim().replace(/\s*>\s*/g, '>')) : [];
+const hasRule = (media, names, property, value) => media.nodes.some(rule => names.every(name => selectors(rule).includes(name)) && (!property || rule.nodes.some(d => d.type === 'decl' && d.prop === property && (value === undefined || d.value === value))));
+test('all columns and aliases exist at every breakpoint', () => {
+    for (const media of variants.nodes.filter(n => n.type === 'atrule')) {
+        const { key } = ranges.find(r => r.query === media.params);
+        for (let n = 1; n <= 12; n++) {
+            const names = [`.${key}\\:col-${n}`, `.col-${key}-${n}`];
+            assert.ok(hasRule(media, names, 'width'), `${key}:col-${n}`);
+            assert.ok(hasRule(media, names.map(s => '.row>' + s), 'width'), `${key}:col-${n} row`);
+        }
+    }
+});
+test('responsive alignment, overflow and spacing are retained', () => {
+    for (const media of variants.nodes.filter(n => n.type === 'atrule')) {
+        const { key } = ranges.find(r => r.query === media.params);
+        for (const name of ['items-center', 'overflow-hidden', 'overflow-x-clip', 'px-4', 'gap-4', 'col-auto', 'offset-0']) assert.ok(hasRule(media, [`.${key}\\:${name}`]), `${key}:${name}`);
+        const offsets = [`.${key}\\:offset-0`, `.offset-${key}-0`];
+        assert.ok(hasRule(media, offsets, 'margin-left', '0'), `${key}:offset-0 reset`);
+        assert.ok(hasRule(media, offsets.map(s => '.row>' + s), 'margin-left', '0'), `${key}:offset-0 row reset`);
+    }
+});
 test('all source utility rules have responsive counterparts', () => { for (const media of variants.nodes.filter(n => n.type === 'atrule')) { let count = 0; media.walkRules(() => count++); let expected = 0; for (const f of imports.filter(f => f.startsWith('utilities/') || f === 'responsive/container.css')) postcss.parse(fs.readFileSync(path.join(root, f), 'utf8')).walkRules(() => expected++); assert.equal(count, expected) } });
