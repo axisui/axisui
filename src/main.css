@@ -1,5 +1,7 @@
 /* AxisUI static entry point */
 @import "./core/variables.css";
+@import "./core/keyframes.css";
+@import "./core/properties.css";
 @import "./base/reset.css";
 @import "./responsive/container.css";
 @import "./utilities/row.css";
@@ -18,5 +20,10 @@
 @import "./utilities/effects.css";
 @import "./utilities/interactivity.css";
 @import "./utilities/transitions.css";
+@import "./utilities/transforms.css";
+@import "./utilities/filters.css";
+@import "./utilities/animations.css";
 @import "./utilities/accessibility.css";
 @import "./responsive/variants.css";
+@import "./responsive/states.css";
+@import "./core/motion.css";

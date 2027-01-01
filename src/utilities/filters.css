@@ -1,0 +1,349 @@
+/* Filters utilities */
+
+.blur-0 {
+    --axis-blur: 0px;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.blur-2 {
+    --axis-blur: 2px;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.blur-4 {
+    --axis-blur: 4px;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.blur-8 {
+    --axis-blur: 8px;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.blur-16 {
+    --axis-blur: 16px;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.blur-24 {
+    --axis-blur: 24px;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.brightness-0 {
+    --axis-brightness: 0%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.brightness-50 {
+    --axis-brightness: 50%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.brightness-75 {
+    --axis-brightness: 75%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.brightness-100 {
+    --axis-brightness: 100%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.brightness-125 {
+    --axis-brightness: 125%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.brightness-150 {
+    --axis-brightness: 150%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.brightness-200 {
+    --axis-brightness: 200%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.contrast-0 {
+    --axis-contrast: 0%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.contrast-50 {
+    --axis-contrast: 50%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.contrast-100 {
+    --axis-contrast: 100%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.contrast-150 {
+    --axis-contrast: 150%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.contrast-200 {
+    --axis-contrast: 200%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.saturate-0 {
+    --axis-saturate: 0%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.saturate-50 {
+    --axis-saturate: 50%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.saturate-100 {
+    --axis-saturate: 100%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.saturate-150 {
+    --axis-saturate: 150%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.saturate-200 {
+    --axis-saturate: 200%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.grayscale-0 {
+    --axis-grayscale: 0%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.grayscale-100 {
+    --axis-grayscale: 100%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.invert-0 {
+    --axis-invert: 0%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.invert-100 {
+    --axis-invert: 100%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.sepia-0 {
+    --axis-sepia: 0%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.sepia-100 {
+    --axis-sepia: 100%;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.hue-rotate-0 {
+    --axis-hue-rotate: 0deg;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.hue-rotate-30 {
+    --axis-hue-rotate: 30deg;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.hue-rotate-60 {
+    --axis-hue-rotate: 60deg;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.hue-rotate-90 {
+    --axis-hue-rotate: 90deg;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.hue-rotate-180 {
+    --axis-hue-rotate: 180deg;
+    filter: blur(var(--axis-blur, 0px)) brightness(var(--axis-brightness, 100%)) contrast(var(--axis-contrast, 100%)) saturate(var(--axis-saturate, 100%)) grayscale(var(--axis-grayscale, 0%)) invert(var(--axis-invert, 0%)) sepia(var(--axis-sepia, 0%)) hue-rotate(var(--axis-hue-rotate, 0deg));
+}
+
+.filter-none {
+    filter: none;
+}
+
+.backdrop-blur-0 {
+    --axis-backdrop-blur: 0px;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-blur-2 {
+    --axis-backdrop-blur: 2px;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-blur-4 {
+    --axis-backdrop-blur: 4px;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-blur-8 {
+    --axis-backdrop-blur: 8px;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-blur-16 {
+    --axis-backdrop-blur: 16px;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-blur-24 {
+    --axis-backdrop-blur: 24px;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-brightness-0 {
+    --axis-backdrop-brightness: 0%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-brightness-50 {
+    --axis-backdrop-brightness: 50%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-brightness-75 {
+    --axis-backdrop-brightness: 75%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-brightness-100 {
+    --axis-backdrop-brightness: 100%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-brightness-125 {
+    --axis-backdrop-brightness: 125%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-brightness-150 {
+    --axis-backdrop-brightness: 150%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-brightness-200 {
+    --axis-backdrop-brightness: 200%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-contrast-0 {
+    --axis-backdrop-contrast: 0%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-contrast-50 {
+    --axis-backdrop-contrast: 50%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-contrast-100 {
+    --axis-backdrop-contrast: 100%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-contrast-150 {
+    --axis-backdrop-contrast: 150%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-contrast-200 {
+    --axis-backdrop-contrast: 200%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-saturate-0 {
+    --axis-backdrop-saturate: 0%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-saturate-50 {
+    --axis-backdrop-saturate: 50%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-saturate-100 {
+    --axis-backdrop-saturate: 100%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-saturate-150 {
+    --axis-backdrop-saturate: 150%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-saturate-200 {
+    --axis-backdrop-saturate: 200%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-grayscale-0 {
+    --axis-backdrop-grayscale: 0%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-grayscale-100 {
+    --axis-backdrop-grayscale: 100%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-invert-0 {
+    --axis-backdrop-invert: 0%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-invert-100 {
+    --axis-backdrop-invert: 100%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-sepia-0 {
+    --axis-backdrop-sepia: 0%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-sepia-100 {
+    --axis-backdrop-sepia: 100%;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-hue-rotate-0 {
+    --axis-backdrop-hue-rotate: 0deg;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-hue-rotate-30 {
+    --axis-backdrop-hue-rotate: 30deg;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-hue-rotate-60 {
+    --axis-backdrop-hue-rotate: 60deg;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-hue-rotate-90 {
+    --axis-backdrop-hue-rotate: 90deg;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-hue-rotate-180 {
+    --axis-backdrop-hue-rotate: 180deg;
+    backdrop-filter: blur(var(--axis-backdrop-blur, 0px)) brightness(var(--axis-backdrop-brightness, 100%)) contrast(var(--axis-backdrop-contrast, 100%)) saturate(var(--axis-backdrop-saturate, 100%)) grayscale(var(--axis-backdrop-grayscale, 0%)) invert(var(--axis-backdrop-invert, 0%)) sepia(var(--axis-backdrop-sepia, 0%)) hue-rotate(var(--axis-backdrop-hue-rotate, 0deg));
+}
+
+.backdrop-filter-none {
+    backdrop-filter: none;
+}

@@ -13,7 +13,15 @@ test('keyboard focus remains visible', () => { assert.match(css, /:focus-visible
 const postcss = require('postcss');
 const variants = postcss.parse(fs.readFileSync(path.join(root, 'responsive/variants.css'), 'utf8'));
 const ranges = require('../scripts/ranges.cjs');
-test('responsive range boundaries and order', () => { assert.deepEqual(variants.nodes.filter(n => n.type === 'atrule').map(n => n.params), ranges.map(r => r.query)); assert.equal(ranges.find(r => r.key === 'md').query, '(480px < width <= 768px)'); assert.equal(ranges.find(r => r.key === 'xs').query, '(width <= 480px)') });
+test('mobile-first thresholds and cascade order', () => {
+    const expected = [0, 576, 768, 992, 1200, 1400];
+    assert.deepEqual(ranges.map(r => r.key), ['xs', 'sm', 'md', 'lg', 'xl', 'xxl']);
+    assert.deepEqual(ranges.map(r => r.min), expected);
+    assert.deepEqual(variants.nodes.filter(n => n.type === 'atrule').map(n => n.params), expected.map(n => `(min-width: ${n}px)`));
+    for (const width of [0, 575.9, 576, 767.9, 768, 991.9, 992, 1199.9, 1200, 1399.9, 1400, 1536, 1920, 3840]) {
+        assert.equal(ranges.filter(r => width >= r.min).at(-1).min, expected.filter(n => width >= n).at(-1));
+    }
+});
 const selectors = rule => rule.type === 'rule' ? rule.selectors.map(s => s.trim().replace(/\s*>\s*/g, '>')) : [];
 const hasRule = (media, names, property, value) => media.nodes.some(rule => names.every(name => selectors(rule).includes(name)) && (!property || rule.nodes.some(d => d.type === 'decl' && d.prop === property && (value === undefined || d.value === value))));
 test('all columns and aliases exist at every breakpoint', () => {

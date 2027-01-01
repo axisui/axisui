@@ -114,18 +114,6 @@
 
 /* Translate Helpers (for centering patterns) */
 
-.translate-middle {
-    transform: translate(-50%, -50%);
-}
-
-.translate-x-middle {
-    transform: translateX(-50%);
-}
-
-.translate-y-middle {
-    transform: translateY(-50%);
-}
-
 /* Z-Index Utilities */
 
 .z-0 {

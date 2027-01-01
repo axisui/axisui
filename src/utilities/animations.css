@@ -1,0 +1,96 @@
+/* Animations utilities */
+
+.animate-spin {
+    animation-name: axis-spin;
+    animation-duration: var(--axis-animation-duration, 1s);
+    animation-timing-function: var(--axis-animation-ease, linear);
+    animation-iteration-count: var(--axis-animation-count, infinite);
+}
+
+.animate-pulse {
+    animation-name: axis-pulse;
+    animation-duration: var(--axis-animation-duration, 1s);
+    animation-timing-function: var(--axis-animation-ease, linear);
+    animation-iteration-count: var(--axis-animation-count, infinite);
+}
+
+.animate-bounce {
+    animation-name: axis-bounce;
+    animation-duration: var(--axis-animation-duration, 1s);
+    animation-timing-function: var(--axis-animation-ease, linear);
+    animation-iteration-count: var(--axis-animation-count, infinite);
+}
+
+.animate-ping {
+    animation-name: axis-ping;
+    animation-duration: var(--axis-animation-duration, 1s);
+    animation-timing-function: var(--axis-animation-ease, linear);
+    animation-iteration-count: var(--axis-animation-count, infinite);
+}
+
+.animate-none {
+    animation: none;
+}
+
+.animate-duration-0 {
+    --axis-animation-duration: 0ms;
+    animation-duration: 0ms;
+}
+
+.animate-duration-150 {
+    --axis-animation-duration: 150ms;
+    animation-duration: 150ms;
+}
+
+.animate-duration-300 {
+    --axis-animation-duration: 300ms;
+    animation-duration: 300ms;
+}
+
+.animate-duration-500 {
+    --axis-animation-duration: 500ms;
+    animation-duration: 500ms;
+}
+
+.animate-duration-700 {
+    --axis-animation-duration: 700ms;
+    animation-duration: 700ms;
+}
+
+.animate-duration-1000 {
+    --axis-animation-duration: 1000ms;
+    animation-duration: 1000ms;
+}
+
+.animate-duration-2000 {
+    --axis-animation-duration: 2000ms;
+    animation-duration: 2000ms;
+}
+
+.animate-repeat-1 {
+    --axis-animation-count: 1;
+    animation-iteration-count: 1;
+}
+
+.animate-repeat-2 {
+    --axis-animation-count: 2;
+    animation-iteration-count: 2;
+}
+
+.animate-repeat-3 {
+    --axis-animation-count: 3;
+    animation-iteration-count: 3;
+}
+
+.animate-repeat-infinite {
+    --axis-animation-count: infinite;
+    animation-iteration-count: infinite;
+}
+
+.animate-ease-linear {
+    --axis-animation-ease: linear;
+}
+
+.animate-ease-in-out {
+    --axis-animation-ease: ease-in-out;
+}

@@ -1,0 +1,26 @@
+@keyframes axis-spin {
+    to {
+        rotate: 360deg;
+    }
+}
+
+@keyframes axis-pulse {
+    50% {
+        opacity: .5;
+    }
+}
+
+@keyframes axis-bounce {
+    50% {
+        translate: 0 -25%;
+    }
+}
+
+@keyframes axis-ping {
+
+    75%,
+    100% {
+        scale: 2;
+        opacity: 0;
+    }
+}

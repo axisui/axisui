@@ -1,0 +1,10 @@
+@media (prefers-reduced-motion: reduce) {
+
+    .motion-reduce,
+    .motion-reduce:focus,
+    .motion-reduce:hover {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}

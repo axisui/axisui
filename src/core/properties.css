@@ -1,0 +1,137 @@
+@property --axis-tx {
+    syntax: "*";
+    inherits: false;
+    initial-value: 0px;
+}
+
+@property --axis-ty {
+    syntax: "*";
+    inherits: false;
+    initial-value: 0px;
+}
+
+@property --axis-rotate {
+    syntax: "*";
+    inherits: false;
+    initial-value: 0deg;
+}
+
+@property --axis-skew-x {
+    syntax: "*";
+    inherits: false;
+    initial-value: 0deg;
+}
+
+@property --axis-skew-y {
+    syntax: "*";
+    inherits: false;
+    initial-value: 0deg;
+}
+
+@property --axis-sx {
+    syntax: "*";
+    inherits: false;
+    initial-value: 1;
+}
+
+@property --axis-sy {
+    syntax: "*";
+    inherits: false;
+    initial-value: 1;
+}
+
+@property --axis-blur {
+    syntax: "*";
+    inherits: false;
+    initial-value: 0px;
+}
+
+@property --axis-brightness {
+    syntax: "*";
+    inherits: false;
+    initial-value: 100%;
+}
+
+@property --axis-contrast {
+    syntax: "*";
+    inherits: false;
+    initial-value: 100%;
+}
+
+@property --axis-saturate {
+    syntax: "*";
+    inherits: false;
+    initial-value: 100%;
+}
+
+@property --axis-grayscale {
+    syntax: "*";
+    inherits: false;
+    initial-value: 0%;
+}
+
+@property --axis-invert {
+    syntax: "*";
+    inherits: false;
+    initial-value: 0%;
+}
+
+@property --axis-sepia {
+    syntax: "*";
+    inherits: false;
+    initial-value: 0%;
+}
+
+@property --axis-hue-rotate {
+    syntax: "*";
+    inherits: false;
+    initial-value: 0deg;
+}
+
+@property --axis-backdrop-blur {
+    syntax: "*";
+    inherits: false;
+    initial-value: 0px;
+}
+
+@property --axis-backdrop-brightness {
+    syntax: "*";
+    inherits: false;
+    initial-value: 100%;
+}
+
+@property --axis-backdrop-contrast {
+    syntax: "*";
+    inherits: false;
+    initial-value: 100%;
+}
+
+@property --axis-backdrop-saturate {
+    syntax: "*";
+    inherits: false;
+    initial-value: 100%;
+}
+
+@property --axis-backdrop-grayscale {
+    syntax: "*";
+    inherits: false;
+    initial-value: 0%;
+}
+
+@property --axis-backdrop-invert {
+    syntax: "*";
+    inherits: false;
+    initial-value: 0%;
+}
+
+@property --axis-backdrop-sepia {
+    syntax: "*";
+    inherits: false;
+    initial-value: 0%;
+}
+
+@property --axis-backdrop-hue-rotate {
+    syntax: "*";
+    inherits: false;
+    initial-value: 0deg;
+}
